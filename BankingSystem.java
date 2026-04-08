@@ -1,14 +1,14 @@
 import java.io.*;
 import java.util.*;
 
-// Custom Exception
+
 class BankingException extends Exception {
     public BankingException(String msg) {
         super(msg);
     }
 }
 
-// Customer Class
+
 class Customer {
     int id;
     String name;
@@ -59,7 +59,7 @@ public class BankingSystem {
         }
     }
 
-    // Create Account
+
     static void createAccount(Scanner sc) throws Exception {
 
         System.out.print("Enter ID (1-20): ");
@@ -88,7 +88,7 @@ public class BankingSystem {
         System.out.println("Account Created!");
     }
 
-    // Display Accounts
+
     static void displayAccounts() throws Exception {
 
         File file = new File(FILE);
@@ -111,7 +111,7 @@ public class BankingSystem {
         br.close();
     }
 
-    // Withdraw Amount
+  
     static void withdraw(Scanner sc) throws Exception {
 
         System.out.print("Enter ID: ");
